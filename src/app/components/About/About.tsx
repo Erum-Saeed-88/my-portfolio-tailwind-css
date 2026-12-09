@@ -25,7 +25,7 @@ export default function About () {
             <span className='w-full md:w-96'>
               <h1 className='text-xl md:text-2xl font-semibold leading-normal p-1'>My Journey</h1>
               <p className='text-white text-sm sm:text-base md:text-lg leading-relaxed font-semibold text-left'>
-                I am a student deeply engaged in the world of software development. My journey began with a curiosity about how websites are built, and over time, I’ve expanded my skill set to include a variety of tools and technologies to bring ideas to life. I am always eager to tackle new challenges and improve my craft.
+                I am a student deeply engaged in the world of software development. My journey began with a curiosity about how websites are built, and over time, I have expanded my skill set to include a variety of tools and technologies to bring ideas to life. I am always eager to tackle new challenges and improve my craft.
               </p>
             </span>
           </div>

@@ -17,14 +17,18 @@ export default function Footer () {
       <ul className="text-sm md:text-xl">
         <li className="flex gap-1 items-center">
           <MdOutlineEmail size={20} />
-          <a href="mailto:Tawassuljunaid1988@gmail.com?subject=Subject%20Here&body=Hello%2C%20I'd%20like%20to%20...">Send me an Email</a>
+          <a href="mailto:erumsaeed16@gmail.com" target="-blank">Email</a>
+        </li>
 
+        <li className="flex gap-1 items-center">
+          <MdOutlineEmail size={20} />
+          <a href="https://www.linkedin.com/in/erum-naz-72a340317/" target="-blank">Linkedin</a>
         </li>
         
         
         <li className="flex gap-1 items-center">
           <FaGithub />
-          <a href="https://github.com/Erum-Saeed-88" target="_blank">github.com/Erum-Saeed-88</a>
+          <a href="https://github.com/Erum-Saeed-88" target="_blank">Github</a>
         </li>
       </ul>
     </div>
